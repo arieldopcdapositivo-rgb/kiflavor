@@ -1,0 +1,15 @@
+SITE KI FLAVOR HAMBURGUERIA
+
+index.html        página principal
+404.html          página de erro
+robots.txt        instruções para buscadores
+css/estilo.css    aparência
+js/app.js         telas, pedido e avaliação
+js/som.js         som dos botões
+js/analytics.js   Google Analytics (cole o ID em const GA)
+img/              fotos
+
+Testar: extraia o ZIP e abra o index.html.
+Publicar: envie o conteúdo desta pasta para a hospedagem, com o index.html na raiz.
+
+Antes de divulgar: confirmar cardápio, preços, entrega, pagamento, telefone e a autorização para usar as fotos.
